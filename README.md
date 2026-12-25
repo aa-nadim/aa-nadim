@@ -6,6 +6,7 @@ I build with **AI agents, LLMs and DevOps tools**, and explain them in short vid
 [![X](https://img.shields.io/badge/X-@a2__nadim-000000?logo=x&logoColor=white)](https://x.com/a2_nadim)
 [![Facebook](https://img.shields.io/badge/Facebook-a2nadim.official-0866FF?logo=facebook&logoColor=white)](https://www.facebook.com/a2nadim.official)
 [![Instagram](https://img.shields.io/badge/Instagram-a2nadim.official-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/a2nadim.official)
+[![Codeforces](https://img.shields.io/badge/Codeforces-GarbageValue-1F8ACB?logo=codeforces&logoColor=white)](https://codeforces.com/profile/GarbageValue)
 
 ## Featured projects
 
@@ -17,6 +18,10 @@ I build with **AI agents, LLMs and DevOps tools**, and explain them in short vid
 | [jenkins-cicd](https://github.com/aa-nadim/jenkins-cicd) | Jenkins pipelines, from a first job to Argo CD | Jenkins, Docker, Argo CD |
 | [aws-bedrock-chatbot](https://github.com/aa-nadim/aws-bedrock-chatbot) | Chatbot using Claude on AWS Bedrock | Python, Streamlit, AWS |
 | [my-vs-code-setup](https://github.com/aa-nadim/my-vs-code-setup) | My VS Code settings with a one-command install | PowerShell, Bash |
+
+## Competitive programming
+
+[Codeforces: GarbageValue](https://codeforces.com/profile/GarbageValue) · max rating 1402 (Specialist) · 480+ problems solved · 130+ contests
 
 ## Tools I use
 
