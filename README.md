@@ -21,7 +21,15 @@ I build with **AI agents, LLMs and DevOps tools**, and explain them in short vid
 
 ## Competitive programming
 
-[Codeforces: GarbageValue](https://codeforces.com/profile/GarbageValue) · max rating 1402 (Specialist) · 480+ problems solved · 130+ contests
+| Site | Profile | Activity |
+|---|---|---|
+| Codeforces | [GarbageValue](https://codeforces.com/profile/GarbageValue) | Max rating 1402 (Specialist), 480+ problems solved, 130+ contests |
+| LeetCode | [GarbageValue](https://leetcode.com/u/GarbageValue/) | 70+ problems solved |
+| CodeChef | [garbage_value](https://www.codechef.com/users/garbage_value) | 35 problems solved |
+| AtCoder | [aa_nadim](https://atcoder.jp/users/aa_nadim) | 19 rated contests |
+| HackerRank | [aa_nadim](https://www.hackerrank.com/profile/aa_nadim) |  |
+| Timus | [288316](https://acm.timus.ru/author.aspx?id=288316) | 13 problems solved |
+| LightOJ | [garbage-value](https://lightoj.com/user/garbage-value) |  |
 
 ## Tools I use
 
